@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Star Media</title>
+</head>
+
+<body>
+
+<!--
+I  used a header because it keeps all  the import ant items at the top of the page.
+I think i t makes  he website easier to navigate since the logo, menu, and search
+bar are all together. I will use CSS later to make it m atch the mockup.
+--> 
+  <header class="site-header">
+    <div class="header-container">
+
+      <a class="site-logo" href="#home">
+        <img src="images/logo.png" alt="Three Star Media logo">
+   </a>
+      <nav class="main-navigation" aria-label="Main navigation">
+   <ul class="navigation-list">
+          <li class="navigation-item">
+            <a class="navigation-link" href="#home">Home</a>
+    </li>
+
+  <li class="navigation-item">
+   <a class="navigation-link" href="#about">About Us</a>
+          </li>
+
+ <li class="navigation-item">
+            <a class="navigation-link" href="#services">Services</a>
+   </li>
+
+   <li class="navigation-item">
+   <a class="navigation-link" href="#team">Team</a>
+    </li>
+
+         <li class="navigation-item">
+     <a class="navigation-link" href="#contact">Contact</a>
+      </li>
+     </ul>
+      </nav>
+
+      <!--
+        The search form is inside the header because it is part of the main
+        navigation area. CSS will later control the width and position.
+      -->
+      <form class="search-form" action="#" method="get">
+        <label class="search-label" for="site-search">Search</label>
+
+        <input
+   class="search-input"
+    type="search"
+     id="site-search"
+ name="search"
+          placeholder="Search"
+        >
+
+      <button class="search-button" type="submit" aria-label="Submit search">
+       Search
+ </button>
+ </form>
+
+   </div>
+  </header>
+
+  <main>
+
+<!--
+      This is the main introduction to the website, so I used a section with
+      an h1. The banner image will become a large background-style image when
+      I add CSS next week.
+    -->
+<section class="hero-section" id="home">
+      <img
+    class="hero-image"
+    src="images/main-banner.jpg"
+  alt="Modern Three Star Media office"
+      >
+
+  <div class="hero-content">
+      <h1 class="hero-title">Welcome to Three Star Media</h1>
+
+        <p class="hero-description">
+  Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam
+ rerum voluptas nesciunt quam nostrum similique nihil laboriosam
+ provident neque, recusandae voluptate temporibus! Animi accusamus
+  id fuga voluptatibus facilis iusto consequuntur!
+        </p>
+
+ <a class="button hero-button" href="#contact">
+  Connect with us
+ <span aria-hidden="true">▶️</span>
+</a>
+ </div>
+ </section>
+
+    <!--
+      I separated the About Us content into an image and a text container.
+      Later, CSS Grid or Flexbox can place them in two columns on desktop
+      and stack them vertically on smaller screens.
+    -->
+  <section class="about-section" id="about">
+  <div class="about-container">
+    <img
+        class="about-image"
+     src="images/about-us.jpg"
+  alt="Meeting room with a large table"
+        >
+
+ <div class="about-content">
+  <h2 class="section-title">About Us</h2>
+
+          <p>
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero
+    unde repellendus exercitationem asperiores ducimus placeat,
+  maxime soluta nesciunt pariatur aliquam consequuntur sequi saepe
+  sint praesentium laboriosam perferendis eius amet ad?
+     </p>
+
+     <p>
+   Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi,
+  velit ipsam? Atque accusamus, excepturi corrupti sunt reiciendis
+     soluta quo commodi quidem, non perferendis vel sed facilis rerum
+     eum in exercitationem?
+          </p>
+  </div>
+
+     </div>
+    </section>
+
+    <!--
+  All service cards belong to the same topic, so they are grouped inside
+  one services section. Each article uses the same service-card class so
+   CSS can create a two-column row followed by a three-column row.
+    -->
+    <section class="services-section" id="services">
+      <div class="services-container">
+
+       <h2 class="section-title">Our Services</h2>
+
+ <div class="services-list">
+
+  <article class="service-card service-card-large">
+       <img
+  class="service-image"
+             src="images/digital.jpg"
+              alt="Person using a laptop and smartphone"
+            >
+
+            <div class="service-content">
+              <h3 class="service-title">Digital Transformation</h3>
+
+              <p class="service-description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eius vel, rem inventore quo tempora animi mollitia eaque error
+                qui consectetur in reprehenderit magnam at vitae corporis
+                quaerat deleniti explicabo nisi?
+              </p>
+
+              <a class="button service-button" href="#">
+                Digital Plans
+                <span aria-hidden="true">▶️</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-large">
+            <img
+              class="service-image"
+              src="images/marketing.jpg"
+              alt="Laptop displaying marketing information and charts"
+            >
+
+            <div class="service-content">
+              <h3 class="service-title">Marketing</h3>
+
+          <p class="service-description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+           Eius vel, rem inventore quo tempora animi mollitia eaque error
+           qui consectetur in reprehenderit magnam at vitae corporis
+        quaerat deleniti explicabo nisi?
+             </p>
+
+      <a class="button service-button" href="#">
+        Marketing Plans
+          <span aria-hidden="true">▶️</span>
+        </a>
+     </div>
+          </article>
+          <article class="service-card service-card-small">
+            <img
+              class="service-image"
+              src="images/video.jpg"
+              alt="Smartphone displaying a video application"
+            >
+
+            <div class="service-content">
+              <h3 class="service-title">Video Production</h3>
+
+              <p class="service-description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eius vel, rem inventore quo tempora animi mollitia eaque error
+                qui consectetur in reprehenderit magnam at vitae corporis
+                quaerat deleniti explicabo nisi?
+              </p>
+
+              <a class="button service-button" href="#">
+                Video Plans
+                <span aria-hidden="true">▶️</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-small">
+            <img
+              class="service-image"
+              src="images/web.jpg"
+              alt="Smartphone and tablet showing website screens"
+            >
+
+            <div class="service-content">
+              <h3 class="service-title">Web Development</h3>
+
+              <p class="service-description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eius vel, rem inventore quo tempora animi mollitia eaque error
+                qui consectetur in reprehenderit magnam at vitae corporis
+                quaerat deleniti explicabo nisi?
+              </p>
+
+              <a class="button service-button" href="#">
+                Web Plans
+                <span aria-hidden="true">▶️</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-small">
+            <img
+              class="service-image"
+              src="images/print.jpg"
+              alt="Newspaper boxes representing print media"
+            >
+
+            <div class="service-content">
+              <h3 class="service-title">Print</h3>
+
+              <p class="service-description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eius vel, rem inventore quo tempora animi mollitia eaque error
+                qui consectetur in reprehenderit magnam at vitae corporis
+                quaerat deleniti explicabo nisi?
+              </p>
+
+              <a class="button service-button" href="#">
+                Print Plans
+                <span aria-hidden="true">▶️</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!--
+      The vision content has its own full-width section because the mockup
+      gives it a different background image. CSS will place the text over
+      the image and add enough contrast to keep it readable.
+    -->
+    <section class="vision-section">
+      <img
+        class="vision-image"
+        src="images/vision.jpg"
+        alt="Abstract blue folded paper shapes"
+      >
+
+      <div class="vision-content">
+        <h2 class="section-title">Our Vision</h2>
+
+        <p class="vision-description">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ex
+          voluptatem deleniti iure, sit accusantium rerum est commodi veniam
+          tempore perspiciatis nobis officiis fugiat eaque. Veritatis
+          exercitationem delectus ex ab laudantium.
+        </p>
+
+        <a class="button vision-button" href="#">
+          Learn More
+          <span aria-hidden="true">▶️</span>
+        </a>
+      </div>
+    </section>
+
+    <!--
+      Each team member is an article because every person has their own
+      image, name, position and description. The shared team-member class
+      will make it easier to reproduce the alternating layout with CSS.
+    -->
+    <section class="team-section" id="team">
+      <div class="team-container">
+
+        <h2 class="section-title">Our Team</h2>
+
+        <div class="team-list">
+
+          <article class="team-member">
+            <img
+              class="team-image"
+              src="images/bob.jpg"
+              alt="Portrait of Bob Rite"
+            >
+
+            <div class="team-content">
+              <h3 class="team-name">Bob Rite</h3>
+              <p class="team-position">CFO and Co-owner</p>
+
+              <p class="team-description">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Amet, aspernatur ratione sed cum ad officiis sint cumque
+                fugiat similique. Earum laudantium deleniti possimus?
+                Voluptatem architecto repellendus harum sit voluptatum
+                tempora.
+              </p>
+            </div>
+          </article>
+
+          <article class="team-member team-member-reverse">
+            <img
+              class="team-image"
+        src="images/john.jpg"
+          alt="Portrait of John Doe"
+            >
+
+      <div class="team-content">
+       <h3 class="team-name">John Doe</h3>
+      <p class="team-position">CEO and Co-owner</p>
+
+              <p class="team-description">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Amet, aspernatur ratione sed cum ad officiis sint cumque
+       fugiat similique. Earum laudantium deleniti possimus?
+                Voluptatem architecto repellendus harum sit voluptatum
+                tempora.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!--
+      The contact form and location are related, so I placed them in one
+      section with two separate containers. CSS can display them in two
+      columns on desktop and one column on mobile.
+    -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-layout">
+
+          <div class="message-area">
+            <h3 class="contact-subtitle">Send us a message</h3>
+
+      <!-- This form is only the HTML structure for now. No JavaScript is
+         being used in this assignment, so the form does not send data
+         to a real server yet. -->
+    <form class="contact-form" action="#" method="post">
+
+       <div class="form-group">
+         <label for="full-name">Full Name</label>
+         <input
+          type="text"
+             id="full-name"
+                  name="full-name"
+            required
+           >
+              </div>
+
+        <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                >
+              </div>
+
+           <div class="form-group">
+          <label for="message">Message</label>
+          <textarea
+                  id="message"
+                 name="message"
+               rows="8"
+                  required
+       ></textarea>
+             </div>
+
+          <button class="send-button" type="submit">Send</button>
+
+            </form>
+          </div>
+
+          <div class="location-area">
+            <h3 class="contact-subtitle">Location</h3>
+
+        <address class="location-address">
+          <strong>Algonquin College</strong><br>
+          1385 Woodroffe Ave<br>
+          Nepean, ON K2G 1V8
+        </address>
+
+       <iframe
+        class="location-map"
+         title="Map showing Algonquin College"
+         src="https://www.google.com/maps?q=Algonquin+College+Ottawa&output=embed"
+        loading="lazy"
+         referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--
+      A table is appropriate here because the days and hours have a clear
+      row-and-column relationship. CSS will later add the borders, colours
+      and spacing shown in the mockup.
+    -->
+    <section class="hours-section">
+      <div class="hours-container">
+
+        <h2 class="hours-title">Hours of operation</h2>
+
+        <table class="hours-table">
+       <thead>
+            <tr>
+              <th scope="col">Days</th>
+              <th scope="col">Hours</th>
+        </tr>
+        </thead>
+
+      <tbody>
+            <tr>
+         <td>Monday - Friday</td>
+      <td>9 AM - 6 PM</td>
+           </tr>
+
+       <tr>
+       <td>Saturday - Sunday</td>
+       <td>Closed</td>
+      </tr>
+    </tbody>
+        </table>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!--
+    I used a footer because this information belongs at the bottom of the
+    entire website. CSS will give it the same dark background as the header.
+  -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <p class="copyright">
+        &copy; Copyright Three Star Media, 2020
+      </p>
+
+      <p class="image-credit">
+     All images are taken from
+        <a href="https://unsplash.com/">Unsplash</a>
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
