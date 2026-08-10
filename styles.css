@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+/* I used a CSS reset so I can start with consistent spacing and sizing. */
+* {
+    margin: 0;
+ padding: 0;
+box-sizing: border-box;
+}
+/* I chose Open Sans because it gives my webpage a clean and modern look. */
+body {
+    font-family: 'Open Sans', sans-serif;
+ color: #222;
+ line-height: 1.5;
+}
+/* I made all images responsive so they fit their containers. */
+img {
+ width: 100%;
+ display: block;
+}
+/* HEADER */
+/* I created a dark header to make the navigation easy to see. */
+.site-header {
+ background: #222;
+ padding: 15px;
+}
+/* I limited the header width to keep the content organized on large screens. */
+.header-container {
+ max-width: 1200px;
+ margin: 0 auto;
+}
+/* I centered the logo and gave it some space from the navigation. */
+.site-logo img {
+    width: 80px;
+    margin: 0 auto 15px;
+}
+/* I removed the default bullet points from my navigation list. */
+.navigation-list {
+    list-style: none;
+}
+/* I styled my navigation links with the gold colour from the design. */
+.navigation-link {
+ display: block;
+    text-align: center;
+ text-decoration: none;
+ color: #c78c06;
+    padding: 15px;
+}
+/* I changed the first navigation link to make it look different. */
+.navigation-item:first-child .navigation-link {
+    color: #222;
+}
+/* I used flexbox to place my search input and button beside each other. */
+.search-form {
+    display: flex;
+    margin-top: 15px;
+}
+/* I moved the label off th screen while keeping it available for accessibility. */
+.search-label {
+ position: absolute;
+left: -9999px;
+}
+/* I allowed my search input to take up the available space. */
+.search-input {
+flex: 1;
+padding: 10px;
+}
+/* I styled my search button using the same gold colour as my navigation. */
+.search-button {
+  padding: 10px;
+  border: 1px solid #c78c06;
+    background: #222;
+  color: #c78c06;
+}
+/* HERO */
+/* I positioned the hero section so I can place my text over the image. */
+.hero-section {
+    position: relative;
+}
+/* I positioned my hero content in the middle of the image. */
+.hero-content {
+  position: absolute;
+    top: 50%;
+ left: 20px;
+ transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+}
+/* I made the main hero heading large so it stands out. */
+.hero-content h1 {
+    font-size: 3rem;
+  margin-bottom: 15px;
+}
+/* I added space below the hero paragraph for better readability. */
+.hero-content p {
+ margin-bottom: 20px;
+}
+/* I created a reusable button style for my call-to-action buttons. */
+.button {
+    display: inline-block;
+ text-decoration: none;
+ background: #c78c06;
+    color: #222;
+ padding: 15px 20px;
+    font-weight: bold;
+}
+/* ABOUT */
+  /* I used the light gold background to separate the About section. */
+.about-section {
+    background: #ffe6ac;
+ padding: 20px;
+}
+/* I kept the About content inside my 1200px maximum width. */
+.about-container {
+ max-width: 1200px;
+     margin: auto;
+}
+/* I  added padding to create more space around my About content. */
+.about-content {
+  padding-top: 20px;
+}
+/* I added space below each section title to improve readability. */
+.section-title {
+    margin-bottom: 15px;
+}
+/* SERVICES */
+/* I limited the Services section to the same maximum width as the rest of my page. */
+.services-container {
+    max-width: 1200px;
+ margin: auto;
+    padding: 20px;
+}
+/* I gave each service card a light gold background to match my design. */
+.service-card {
+    background: #ffe6ac;
+margin-bottom: 20px;
+}
+/* I added padding inside each service card so the text has room. */
+.service-content {
+ padding: 20px;
+}
+/* I added space below my service titles. */
+.service-title {
+    margin-bottom: 15px;
+}
+/* I made the service button dark so it contrasts with the card. */
+.service-button {
+    margin-top: 15px;
+ background: #222;
+    color: white;
+}
+/* VISION */
+/* I positioned the Vision text over the image. */
+.vision-section {
+  position: relative;
+  color: white;
+}
+/* I placed the Vision content in the centre of the image. */
+.vision-content {
+ position: absolute;
+    top: 50%;
+    left: 20px;
+ transform: translateY(-50%);
+    max-width: 700px;
+}
+/* I used a dark button with a gold border to make it stand out. */
+.vision-button {
+    background: #222;
+ color: white;
+ border: 1px solid #c78c06;
+    margin-top: 20px;
+}
+/* TEAM */
+/* I used the light gold background to separate my Team section. */
+.team-section {
+ background: #ffe6ac;
+   padding: 20px;
+}
+/* I kept my Team content inside the 1200px maximum width. */
+.team-container {
+ max-width: 1200px;
+    margin: auto;
+}
+/* I added space between each team member. */
+.team-member {
+    margin-bottom: 30px;
+}
+/* I added padding around the team member information. */
+.team-content {
+    padding: 20px;
+}
+/* I used a gold border to separate the position from the rest of the content. */
+.team-position {
+ border-bottom: 2px solid #c78c06;
+ padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+/* CONTACT */
+/* I kept my Contact section within the same maximum width. */
+.contact-container {
+    max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+/* I added space below the contact subtitle. */
+.contact-subtitle {
+margin-bottom: 15px;
+}
+/* I added space between each form field. */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* I made my form fields fill the available width. */
+input,
+textarea {
+ width: 100%;
+   padding: 10px;
+}
+/* I styled the send button to match my dark and gold colour palette. */
+.send-button {
+ background: #222;
+ color: #c78c06;
+    padding: 10px 20px;
+}
+/* I made the map responsive and gave it a fixed height. */
+.location-map {
+    width: 100%;
+   height: 350px;
+ border: 0;
+}
+/* HOURS */
+/* I kept my Hours section inside the 1200px maximum width. */
+.hours-container {
+ max-width: 1200px;
+ margin: auto;
+    padding: 20px;
+}
+/* I made the table use the full available width. */
+.hours-table {
+    width: 100%;
+ border-collapse: collapse;
+}
+/* I used the light gold colour for my table headings. */
+.hours-table th {
+    background: #ffe6ac;
+}
+/* I added borders and padding to make my table easier to read. */
+.hours-table th,
+.hours-table td {
+ border: 1px solid #222;
+padding: 15px;
+    text-align: left;
+}
+/* FOOTER */
+/* I used the same dark background as my header for consistency. */
+.site-footer {
+background: #222;
+ color: #c78c06;
+    padding: 20px;
+}
+/* I kept my footer content inside the 1200px maximum width. */
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+/* DESKTOP */
+/* I added a media query so I can change the layout for screens 760px and wider. */
+@media screen and (min-width: 760px) {
+
+    /* I used flexbox to place my logo, navigation, and search bar in one row. */
+    .header-container {
+        display: flex;
+     align-items: center;
+        gap: 20px;
+    }
+    /* I allowed the navigation to take up the available space. */
+    .main-navigation {
+     flex: 1;
+    }
+    /* I changed my navigation into a horizontal layout on larger screens. */
+    .navigation-list {
+     display: flex;
+        justify-content: space-around;
+    }
+    /* I gave my search form a fixed width on desktop screens. */
+    .search-form {
+        width: 250px;
+     margin-top: 0;
+    }
+    /* I created two columns for my About section on larger screens. */
+    .about-container {
+        display: grid;
+     grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    /* I created a six-column grid so I can organize my service cards. */
+    .services-list {
+     display: grid;
+     grid-template-columns: repeat(6, 1fr);
+        gap: 20px;
+    }
+    /* I made large service cards take up three columns. */
+    .service-card-large {
+     grid-column: span 3;
+    }
+    /* I made small service cards take up two columns. */
+    .service-card-small {
+     grid-column: span 2;
+    }
+    /* I placed the team image and content beside each other on desktop. */
+    .team-member {
+        display: grid;
+     grid-template-columns: 1fr 1fr;
+    }
+    /* I reversed the order for selected team members to create visual variety. */
+    .team-member-reverse .team-image {
+     order: 2;
+    }
+    /* I placed the text before the image for reversed team members. */
+    .team-member-reverse .team-content {
+     order: 1;
+    }
+    /* I created two columns for my contact information and map. */
+    .contact-layout {
+        display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 30px;
+    }
+}
+
